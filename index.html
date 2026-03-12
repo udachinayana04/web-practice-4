@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Я - студент ВШЭ | Practice 4</title>
+    <meta name="description" content="One-page страница студента ВШЭ с учебным профилем, расписанием, медиа и формой обратной связи">
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Prata&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#pageNav" data-bs-smooth-scroll="true" tabindex="0">
+    <nav id="pageNav" class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-3" href="#top">
+                <img src="assets/favicon.png" alt="Логотип ВШЭ" width="40" height="40">
+                <span>Я - студент ВШЭ</span>
+            </a>
+            <button
+                class="navbar-toggler border-0"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNav"
+                aria-controls="mainNav"
+                aria-expanded="false"
+                aria-label="Переключить навигацию"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div id="mainNav" class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                    <li class="nav-item"><a class="nav-link" href="#about">Обо мне</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Проекты</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#media">Медиа</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#schedule">Расписание</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#analytics">Диаграмма</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Форма</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="top">
+        <section class="hero-section">
+            <div class="container">
+                <div class="row align-items-center g-4 g-xl-5">
+                    <div class="col-lg-7">
+                        <span class="eyebrow">МИЭМ • Прикладная математика • 4 курс</span>
+                        <h1 class="display-3 hero-title">Я учусь в ВШЭ и превращаю расписание, математику и проекты в понятные интерфейсы.</h1>
+                        <p class="hero-lead">
+                            Эта страница собрана на основе ЛР 1-2: здесь сохранены данные обо мне, проекты, учебное расписание,
+                            словарь студента и форма обратной связи, но теперь все объединено в единый one-page макет.
+                        </p>
+                        <div class="d-flex flex-wrap gap-3 hero-actions">
+                            <a class="btn btn-accent btn-lg" href="#contact">Связаться со мной</a>
+                            <a class="btn btn-outline-light btn-lg" href="#analytics">Смотреть нагрузку</a>
+                        </div>
+                        <div class="row g-3 mt-4">
+                            <div class="col-sm-4">
+                                <div class="hero-metric">
+                                    <span class="metric-value">286</span>
+                                    <span class="metric-label">баллов ЕГЭ</span>
+                                </div>
+                            </div>
+                            <div class="col-sm-4">
+                                <div class="hero-metric">
+                                    <span class="metric-value">12</span>
+                                    <span class="metric-label">пар в неделю</span>
+                                </div>
+                            </div>
+                            <div class="col-sm-4">
+                                <div class="hero-metric">
+                                    <span class="metric-value">2022</span>
+                                    <span class="metric-label">год поступления</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <article class="profile-card">
+                            <div class="profile-card__badge">Active</div>
+                            <img class="profile-card__image" src="assets/campus.jpg" alt="Кампус МИЭМ ВШЭ">
+                            <div class="profile-card__body">
+                                <p class="profile-card__meta">7 февраля 2026</p>
+                                <h2>Удачина Яна Владимировна</h2>
+                                <p>
+                                    Учусь находить закономерности там, где другие видят хаос. Люблю аналитические задачи,
+                                    сложные алгоритмы и визуализацию данных.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="content-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">Обо мне</span>
+                    <h2>Личная страница в формате академического профиля</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-xl-7">
+                        <div class="surface-card h-100">
+                            <p class="lead mb-4">
+                                Я поступила в ВШЭ после школы и выбрала МИЭМ, потому что мне ближе всего прикладная сторона математики:
+                                моделирование, анализ данных, вычисления и программирование.
+                            </p>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="fact-tile">
+                                        <h3>Образовательная программа</h3>
+                                        <p>«Прикладная математика» с упором на стохастические модели, алгоритмы и вычислительные методы.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="fact-tile">
+                                        <h3>Фокус интересов</h3>
+                                        <p>Дашборды, исследовательские семинары, суперкомпьютерное моделирование и веб-разработка.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion mt-4" id="aboutAccordion">
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button
+                                            class="accordion-button"
+                                            type="button"
+                                            data-bs-toggle="collapse"
+                                            data-bs-target="#programDetails"
+                                            aria-expanded="true"
+                                            aria-controls="programDetails"
+                                        >
+                                            Подробнее о программе
+                                        </button>
+                                    </h3>
+                                    <div id="programDetails" class="accordion-collapse collapse show" data-bs-parent="#aboutAccordion">
+                                        <div class="accordion-body">
+                                            Программа готовит специалистов в области математического моделирования, анализа данных,
+                                            разработки сложных алгоритмов и исследовательской работы. В расписании сочетаются лекции,
+                                            практики, семинары и проектные задачи.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-5">
+                        <aside class="surface-card h-100 quote-panel">
+                            <span class="quote-panel__label">Словарь студента</span>
+                            <dl class="mb-0 glossary-list">
+                                <dt>НИС</dt>
+                                <dd>Научно-исследовательский семинар, где мы обсуждаем идеи, методы и результаты.</dd>
+                                <dt>Дедлайн</dt>
+                                <dd>Крайний срок сдачи работы, который определяет темп всей недели.</dd>
+                                <dt>МИЭМ</dt>
+                                <dd>Институт электроники и математики ВШЭ, где учеба постоянно связана с практикой.</dd>
+                            </dl>
+                        </aside>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="content-section content-section--muted">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">Проекты</span>
+                    <h2>Темы, над которыми я работала</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <article class="project-card h-100">
+                            <span class="project-card__index">01</span>
+                            <h3>Архитектура доверенного ПО</h3>
+                            <p>Разработка функциональной и системной архитектуры для обеспечения жизненного цикла доверенного программного обеспечения.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="project-card h-100">
+                            <span class="project-card__index">02</span>
+                            <h3>Финансовые дашборды</h3>
+                            <p>Собираю аналитические панели, которые помогают быстро считывать данные и принимать решения.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="project-card h-100">
+                            <span class="project-card__index">03</span>
+                            <h3>Метод Рунге-Кутты</h3>
+                            <p>Исследую численные методы решения систем обыкновенных дифференциальных уравнений и визуализирую результат.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="media" class="content-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">Медиа</span>
+                    <h2>Видео и аудио</h2>
+                </div>
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-lg-8">
+                        <div class="surface-card media-card h-100">
+                            <video class="media-player media-player--video" controls poster="assets/poster.jpg" preload="metadata" aria-label="Видео-презентация">
+                                <source src="media/movie.mp4" type="video/mp4">
+                                Ваш браузер не поддерживает встроенное видео.
+                            </video>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="surface-card media-card h-100 media-card--audio">
+                            <p class="mb-0">Песня Леонида Агутина «Хоп хэй лала лэй».</p>
+                            <div class="audio-shell">
+                                <audio class="media-player media-player--audio" controls preload="metadata" aria-label="Аудио-трек">
+                                    <source src="media/music.mp3" type="audio/mpeg">
+                                    Ваш браузер не поддерживает аудио.
+                                </audio>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="schedule" class="content-section">
+            <div class="container">
+                <div class="row g-4 align-items-start">
+                    <div class="col-xl-8">
+                        <div class="section-heading">
+                            <span class="section-kicker">Расписание</span>
+                            <h2>Учебная неделя на 12 пар</h2>
+                        </div>
+                        <div class="surface-card p-0 overflow-hidden">
+                            <div class="table-responsive">
+                                <table class="table table-dark table-hover align-middle mb-0 schedule-table">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">День</th>
+                                            <th scope="col">Время</th>
+                                            <th scope="col">Предмет</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <th scope="row" rowspan="3">Понедельник</th>
+                                            <td>13:00 - 14:20</td>
+                                            <td>Предвестники переломных моментов, лекция</td>
+                                        </tr>
+                                        <tr>
+                                            <td>14:40 - 16:00</td>
+                                            <td>Предвестники переломных моментов, семинар</td>
+                                        </tr>
+                                        <tr>
+                                            <td>16:20 - 17:40</td>
+                                            <td>Предвестники переломных моментов, семинар</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row" rowspan="3">Вторник</th>
+                                            <td>13:00 - 14:20</td>
+                                            <td>Прикладные стохастические модели, лекция</td>
+                                        </tr>
+                                        <tr>
+                                            <td>14:40 - 16:00</td>
+                                            <td>Прикладные стохастические модели, семинар</td>
+                                        </tr>
+                                        <tr>
+                                            <td>19:40 - 21:00</td>
+                                            <td>Собрание 4 курса ПМ</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row" rowspan="2">Среда</th>
+                                            <td>13:00 - 14:20</td>
+                                            <td>Веб-программирование, лекция</td>
+                                        </tr>
+                                        <tr>
+                                            <td>14:40 - 16:00</td>
+                                            <td>Веб-программирование, семинар</td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row" rowspan="4">Четверг</th>
+                                            <td>09:30 - 10:50</td>
+                                            <td>Введение в суперкомпьютерное моделирование, лекция</td>
+                                        </tr>
+                                        <tr>
+                                            <td>11:10 - 12:30</td>
+                                            <td>Научно-исследовательский семинар</td>
+                                        </tr>
+                                        <tr>
+                                            <td>13:00 - 14:20</td>
+                                            <td>Научно-исследовательский семинар</td>
+                                        </tr>
+                                        <tr>
+                                            <td>14:40 - 16:00</td>
+                                            <td>Прикладные стохастические модели, практика</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-4">
+                        <div class="surface-card timeline-card">
+                            <span class="section-kicker">Формат учебы</span>
+                            <ul class="list-group list-group-flush timeline-list">
+                                <li class="list-group-item">
+                                    <strong>Лекции</strong>
+                                    <span>Теория и постановка задач на неделю.</span>
+                                </li>
+                                <li class="list-group-item">
+                                    <strong>Семинары</strong>
+                                    <span>Решение задач и обсуждение подходов.</span>
+                                </li>
+                                <li class="list-group-item">
+                                    <strong>Практика</strong>
+                                    <span>Работа с моделями, кодом и вычислениями.</span>
+                                </li>
+                                <li class="list-group-item">
+                                    <strong>НИС</strong>
+                                    <span>Исследовательские идеи и академическое обсуждение.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="analytics" class="content-section content-section--muted">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">Диаграмма</span>
+                    <h2>Недельная нагрузка по дням</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-8">
+                        <div class="surface-card chart-card">
+                            <div id="studyLoadChart" class="chart-host" aria-label="Диаграмма учебной нагрузки"></div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="surface-card insight-card h-100">
+                            <h3>Что показывает диаграмма</h3>
+                            <p>Самый плотный день недели - четверг: на него приходится 4 пары. Среда легче остальных, поэтому ее удобно использовать под самостоятельную работу и проектные задачи.</p>
+                            <div class="insight-stat">
+                                <span class="insight-stat__value">33%</span>
+                                <span class="insight-stat__label">недельной нагрузки сконцентрировано в четверг</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">Обратная связь</span>
+                    <h2>Форма связи</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="surface-card contact-note h-100">
+                            <h3>Когда писать</h3>
+                            <p>Можно написать по учебным вопросам, проектам, совместной работе или просто для знакомства.</p>
+                            <div class="contact-note__chips">
+                                <span class="badge text-bg-light">Проекты</span>
+                                <span class="badge text-bg-light">Вопросы по учебе</span>
+                                <span class="badge text-bg-light">Стажировки</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <form id="feedbackForm" class="surface-card row g-3 needs-validation" novalidate>
+                            <div class="col-md-6">
+                                <label for="name" class="form-label">Имя</label>
+                                <input type="text" class="form-control form-control-lg" id="name" list="nameOptions" placeholder="Ваше имя" required>
+                                <datalist id="nameOptions">
+                                    <option value="Коллега"></option>
+                                    <option value="Преподаватель"></option>
+                                </datalist>
+                                <div class="invalid-feedback">Укажите имя.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control form-control-lg" id="email" placeholder="example@hse.ru" required>
+                                <div class="invalid-feedback">Нужен корректный email.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="phone" class="form-label">Телефон</label>
+                                <input type="tel" class="form-control" id="phone" pattern="[0-9]{11}" placeholder="89991234567">
+                                <div class="form-text">11 цифр без пробелов и символов.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="birthdate" class="form-label">Дата рождения</label>
+                                <input type="date" class="form-control" id="birthdate">
+                            </div>
+                            <div class="col-12">
+                                <label for="age" class="form-label d-flex justify-content-between">
+                                    <span>Возраст</span>
+                                    <output id="ageOutput" for="age">20</output>
+                                </label>
+                                <input type="range" class="form-range" min="16" max="99" value="20" id="age">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="topic" class="form-label">Тема</label>
+                                <select id="topic" class="form-select">
+                                    <option value="project">Проект</option>
+                                    <option value="help">Вопрос</option>
+                                    <option value="job">Оффер</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="file" class="form-label">Файл</label>
+                                <input class="form-control" type="file" id="file">
+                            </div>
+                            <div class="col-12">
+                                <label for="message" class="form-label">Сообщение</label>
+                                <textarea class="form-control" id="message" rows="5" placeholder="Введите сообщение..." required></textarea>
+                                <div class="invalid-feedback">Добавьте текст сообщения.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <span class="form-label d-block">Способ связи</span>
+                                <div class="d-flex flex-wrap gap-3 pt-2">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="contactMethod" id="contactTg" checked>
+                                        <label class="form-check-label" for="contactTg">Telegram</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="contactMethod" id="contactEmail">
+                                        <label class="form-check-label" for="contactEmail">Email</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <label for="color" class="form-label">Любимый цвет</label>
+                                <input type="color" class="form-control form-control-color" id="color" value="#1348ff" title="Выберите цвет">
+                            </div>
+                            <div class="col-md-3 d-flex align-items-end">
+                                <div class="form-check mb-2">
+                                    <input class="form-check-input" type="checkbox" value="" id="copy">
+                                    <label class="form-check-label" for="copy">Отправить копию мне</label>
+                                </div>
+                            </div>
+                            <div class="col-12 d-flex flex-wrap gap-3 pt-3">
+                                <button class="btn btn-accent btn-lg" type="submit">Отправить</button>
+                                <button class="btn btn-outline-secondary btn-lg" type="reset">Очистить</button>
+                            </div>
+                            <div class="col-12">
+                                <div id="formStatus" class="alert alert-success mt-2 mb-0 d-none" role="status">
+                                    Форма заполнена корректно. Для этой практики отправка остается демонстрационной.
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container d-flex justify-content-md-end justify-content-center">
+            <address class="mb-0">Москва, ВШЭ МИЭМ © 2026</address>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.plot.ly/plotly-2.30.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
